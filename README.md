@@ -35,7 +35,7 @@ Then ask your agent for something, such as "show me the block diagram of C:\path
 
 - **Reading** works on any VI, including broken ones. All 964 example VIs that ship with LabVIEW can be read.
 - **Creating:** as a stress test, every shipped example is converted to a `vi_create` spec and rebuilt. 262 of 964 come back identical to NI's original, and 64 more are rebuilt with differences. These are often large, advanced examples (Actor Framework and so on). Typical requests from users are smaller.
-- **Not yet:** hardware I/O (DAQmx, VISA instruments), Flat Sequence and In Place structures, user events, and wrapping existing code in a new structure. Testing so far covers only LabVIEW 2026 (English). Reports from other versions are very welcome.
+- **Not yet:** hardware I/O (DAQmx, VISA instruments), Flat Sequence and In Place structures, user events, and wrapping existing code in a new structure. Testing so far covers only LabVIEW 2026 (English). [Reports from other versions](https://github.com/shlim-t/labview-mcp/issues/new?template=compatibility-report.yml) are very welcome.
 
 > Not affiliated with or endorsed by NI (Emerson). LabVIEW is a trademark of National Instruments Corp. This is a personal open-source project.
 
@@ -313,7 +313,7 @@ Types: `dbl sgl i8 i16 i32 i64 u8 u16 u32 u64 bool string path error`, VI Server
 - Python ≥ 3.10.
 - `vi_create`, `vi_dump`, and `vi_edit` use small helper VIs shipped in the package and saved in **LabVIEW 2015** format, so they open in LabVIEW 2015 and later. They call scripting methods that an older LabVIEW might lack. In that case the tool reports which helper cannot run, and `vi_dump` falls back to its scan reader where it can.
 
-Tested on **LabVIEW 2026 Q3 (64-bit, English)** under Korean Windows. Reports from other versions and languages are welcome.
+Tested on **LabVIEW 2026 Q3 (64-bit, English)** under Korean Windows. [Reports from other versions and languages](https://github.com/shlim-t/labview-mcp/issues/new?template=compatibility-report.yml) are welcome.
 
 ## Install
 

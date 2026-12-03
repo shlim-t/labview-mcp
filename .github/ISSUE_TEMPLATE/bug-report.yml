@@ -1,0 +1,27 @@
+name: Bug report
+description: Something labview-mcp did wrong
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you asked the agent, which tool it called, and what went wrong. Paste the error text.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: input
+    id: setup
+    attributes:
+      label: Setup
+      placeholder: "LabVIEW 2026 Q3 64-bit English, labview-mcp 0.40.1, Claude Code"
+    validations:
+      required: true
+  - type: textarea
+    id: vi
+    attributes:
+      label: VI or spec to reproduce
+      description: Attach the VI (zipped) or paste the vi_create / vi_edit spec, if you can.
