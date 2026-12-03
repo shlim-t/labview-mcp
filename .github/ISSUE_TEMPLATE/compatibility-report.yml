@@ -1,0 +1,43 @@
+name: LabVIEW version report
+description: Tell us how labview-mcp works on your LabVIEW version or language
+title: "[compat] LabVIEW <version> <bitness> <language>"
+labels: ["compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Testing so far covers only LabVIEW 2026 (64-bit, English). A report from any other setup helps, even if everything worked.
+  - type: input
+    id: labview
+    attributes:
+      label: LabVIEW version
+      placeholder: "e.g. LabVIEW 2021 SP1 (32-bit), Community Edition"
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: LabVIEW language / Windows language
+      placeholder: "e.g. Japanese LabVIEW on Japanese Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: labview-mcp version
+      placeholder: "output of: pip show labview-mcp"
+  - type: checkboxes
+    id: tools
+    attributes:
+      label: What worked?
+      options:
+        - label: Reading (vi_info, vi_text, vi_snapshot, vi_dump)
+        - label: Creating (vi_create)
+        - label: Editing (vi_edit)
+        - label: Running (vi_run, vi_test)
+        - label: Projects and builds (project_create, project_build)
+  - type: textarea
+    id: notes
+    attributes:
+      label: What broke, or anything else worth knowing
+      description: Error text, the request you gave the agent, and a VI if you can share one.
